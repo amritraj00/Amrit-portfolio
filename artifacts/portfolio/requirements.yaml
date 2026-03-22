@@ -1,0 +1,31 @@
+packages:
+  "framer-motion": "For premium smooth scroll and hover animations"
+  "react-hook-form": "For robust contact form state management"
+  "@hookform/resolvers": "For Zod schema validation with react-hook-form"
+  "clsx": "For dynamic class merging"
+  "tailwind-merge": "For safe tailwind class composition"
+
+images:
+  - path: "artifacts/portfolio/public/images/profile.png"
+    description: "Professional friendly portrait of an Indian male software developer looking at the camera, wearing a smart casual outfit, soft lighting, solid light purple background"
+    aspect_ratio: "1:1"
+  - path: "artifacts/portfolio/public/images/hero-shape.png"
+    description: "Abstract soft purple and blue gradient mesh floating shape on transparent background, 3d glassmorphism style"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/project-movie.png"
+    description: "Modern movie booking application user interface, dark mode, cinema theme, glowing accents"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/project-food.png"
+    description: "Delicious food delivery app interface mockup, bright vibrant colors, modern UI"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/project-climate.png"
+    description: "Climate change chatbot app interface, earth tones, data visualization charts, modern UI"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/project-cloud.png"
+    description: "Cloud computing architecture diagram visualization, AWS theme, floating servers and nodes, modern tech style"
+    aspect_ratio: "16:9"
+
+notes:
+  - This is a frontend-only single-page portfolio
+  - Uses Framer Motion for scroll animations
+  - Contact form is simulated and will show a success toast on submit
