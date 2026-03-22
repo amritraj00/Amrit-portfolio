@@ -1,31 +1,39 @@
 import { motion } from "framer-motion";
-import { ShieldCheck, Award } from "lucide-react";
+import { ShieldCheck, Award, Monitor, Wifi } from "lucide-react";
 import { SectionHeading, GlassCard } from "../ui-elements";
 
 const CERTS = [
   {
-    title: "AWS Academy Cloud Architecting",
+    title: "AWS Academy Graduate - Cloud Architecting",
     issuer: "Amazon Web Services",
-    year: "2025",
+    year: "Dec 2025",
     icon: ShieldCheck,
     color: "text-orange-500",
     bg: "bg-orange-500/10"
   },
   {
-    title: "Generative AI",
+    title: "Master Generative AI & Generative AI Tools",
     issuer: "Infosys Springboard",
-    year: "2025",
+    year: "Aug 2025",
     icon: Award,
     color: "text-blue-500",
     bg: "bg-blue-500/10"
   },
   {
-    title: "Operating Systems & Networking",
+    title: "Introduction to Hardware and Operating Systems",
     issuer: "Coursera",
-    year: "2024",
-    icon: Award,
+    year: "Sep 2024",
+    icon: Monitor,
     color: "text-primary",
     bg: "bg-primary/10"
+  },
+  {
+    title: "Fundamental of Network Communication",
+    issuer: "Coursera",
+    year: "Sep 2024",
+    icon: Wifi,
+    color: "text-green-500",
+    bg: "bg-green-500/10"
   }
 ];
 

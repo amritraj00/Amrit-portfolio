@@ -9,6 +9,12 @@ export function About() {
   const { toast } = useToast();
 
   const handleDownload = () => {
+    const link = document.createElement("a");
+    link.href = `${import.meta.env.BASE_URL}Amrit_Raj_Resume.pdf`;
+    link.download = "Amrit_Raj_Resume.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
     toast({
       title: "Downloading Resume",
       description: "Amrit_Raj_Resume.pdf is being downloaded.",
@@ -40,7 +46,7 @@ export function About() {
               <h3 className="text-2xl font-bold">Amrit Raj</h3>
               
               <p className="text-muted-foreground leading-relaxed text-lg">
-                I am a B.Tech Computer Science student at Lovely Professional University, passionate about full-stack development and cloud technologies. I specialize in building scalable web applications using the MERN stack and have hands-on experience with AWS cloud services. My goal is to become a skilled cloud engineer who bridges the gap between software development and cloud infrastructure.
+                I am a B.Tech Computer Science student at Lovely Professional University, passionate about cloud technologies and web development. I build responsive web applications using React and have hands-on experience with AWS, Docker, and cloud services. My goal is to become a skilled cloud engineer who bridges the gap between software development and cloud infrastructure.
               </p>
               
               <div className="space-y-3">

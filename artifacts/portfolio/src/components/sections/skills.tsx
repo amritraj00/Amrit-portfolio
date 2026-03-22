@@ -47,15 +47,13 @@ export function Skills() {
                     <span className="text-foreground">{skill.name}</span>
                     <span className="text-muted-foreground">{skill.level}%</span>
                   </div>
-                  <div className="h-2.5 w-full bg-muted rounded-full overflow-hidden">
-                    <motion.div 
-                      initial={{ width: 0 }}
-                      whileInView={{ width: `${skill.level}%` }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 1, delay: index * 0.1, ease: "easeOut" }}
-                      className="h-full bg-gradient-to-r from-primary to-secondary rounded-full"
-                    />
-                  </div>
+                  <motion.div 
+                    initial={{ width: 0 }}
+                    whileInView={{ width: `${skill.level}%` }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 1, delay: index * 0.1, ease: "easeOut" }}
+                    className="h-2.5 bg-gradient-to-r from-primary to-secondary rounded-full"
+                  />
                 </div>
               ))}
             </div>
