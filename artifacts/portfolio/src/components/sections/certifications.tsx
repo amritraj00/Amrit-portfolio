@@ -9,7 +9,7 @@ const CERTS = [
     icon: ShieldCheck,
     color: "text-orange-500",
     bg: "bg-orange-500/10",
-    url: "https://www.credly.com/badges"
+    url: "https://drive.google.com/file/d/1fRPRVxBsvQfZEJo0cn5N-ZZYGzIlSqal/view?usp=sharing"
   },
   {
     title: "Master Generative AI & Generative AI Tools",
