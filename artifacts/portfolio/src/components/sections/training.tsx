@@ -6,7 +6,7 @@ const EXPERIENCES = [
   {
     title: "NGO Experience",
     org: "Neta Ji Seva Sansthan",
-    duration: "15 Days",
+    duration: "2024",
     type: "Social Work & Teaching",
     desc: "Contributed to community education by teaching underprivileged children and participating in social welfare activities.",
     icon: HeartHandshake,
