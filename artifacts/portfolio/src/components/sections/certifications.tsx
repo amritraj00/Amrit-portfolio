@@ -36,7 +36,7 @@ const CERTS = [
     icon: Wifi,
     color: "text-green-500",
     bg: "bg-green-500/10",
-    url: "https://www.coursera.org/account/accomplishments"
+    url: "https://drive.google.com/file/d/1wjUYs4IzpeBLm3m_pFfnLF1vzrtvHjXM/view?usp=sharing"
   }
 ];
 
