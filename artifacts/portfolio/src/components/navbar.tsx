@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Moon, Sun, Menu, X } from "lucide-react";
+import { Moon, Sun, Menu, X, Download } from "lucide-react";
 import { useTheme } from "@/hooks/use-theme";
 import { Button } from "./ui-elements";
 import { motion, AnimatePresence } from "framer-motion";
@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { name: "Education", href: "#education" },
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
+  { name: "Certifications", href: "#certifications" },
   { name: "Contact", href: "#contact" },
 ];
 
@@ -56,7 +57,16 @@ export function Navbar() {
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
               </a>
             ))}
-            
+
+            <a
+              href={`${import.meta.env.BASE_URL}Amrit_Raj_Resume.pdf`}
+              download="Amrit_Raj_Resume.pdf"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-colors shadow-sm"
+            >
+              <Download size={15} />
+              Resume
+            </a>
+
             <button
               onClick={toggleTheme}
               className="p-2 rounded-full hover:bg-muted text-muted-foreground hover:text-foreground transition-colors"
@@ -104,6 +114,15 @@ export function Navbar() {
                   {link.name}
                 </a>
               ))}
+              <a
+                href={`${import.meta.env.BASE_URL}Amrit_Raj_Resume.pdf`}
+                download="Amrit_Raj_Resume.pdf"
+                onClick={() => setMobileMenuOpen(false)}
+                className="mt-4 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-colors"
+              >
+                <Download size={16} />
+                Download Resume
+              </a>
             </nav>
           </motion.div>
         )}
