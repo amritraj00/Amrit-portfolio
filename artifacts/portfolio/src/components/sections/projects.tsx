@@ -35,18 +35,18 @@ export function Projects() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading label="Portfolio" title="Featured Projects" />
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           {PROJECTS.map((project, index) => (
             <GlassCard
               key={project.title}
-              initial={{ opacity: 0, y: 40 }}
+              initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: index * 0.1 }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
               className="group flex flex-col p-0 overflow-hidden"
             >
               {/* Image Thumbnail */}
-              <div className="relative h-64 overflow-hidden bg-muted">
+              <div className="relative h-40 overflow-hidden bg-muted">
                 <img 
                   src={`${import.meta.env.BASE_URL}images/${project.image}`}
                   alt={project.title}
@@ -56,28 +56,28 @@ export function Projects() {
               </div>
               
               {/* Content */}
-              <div className="p-8 flex flex-col flex-1">
-                <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors">
+              <div className="p-5 flex flex-col flex-1">
+                <h3 className="text-base font-bold mb-1.5 group-hover:text-primary transition-colors">
                   {project.title}
                 </h3>
                 
-                <p className="text-muted-foreground mb-6 flex-1">
+                <p className="text-muted-foreground text-sm mb-3 flex-1 leading-relaxed">
                   {project.description}
                 </p>
                 
-                <div className="flex flex-wrap gap-2 mb-8">
+                <div className="flex flex-wrap gap-1.5 mb-4">
                   {project.tech.map((tag) => (
                     <Badge key={tag}>{tag}</Badge>
                   ))}
                 </div>
                 
-                <div className="flex items-center gap-4 mt-auto pt-4 border-t border-border/50">
-                  <Button variant="default" className="flex-1 gap-2" onClick={() => window.open(project.liveUrl, "_blank")}>
-                    <ExternalLink size={18} />
-                    View Project
+                <div className="flex items-center gap-2 pt-3 border-t border-border/50">
+                  <Button variant="default" className="flex-1 gap-1.5 text-xs h-8" onClick={() => window.open(project.liveUrl, "_blank")}>
+                    <ExternalLink size={13} />
+                    View
                   </Button>
-                  <Button variant="outline" className="flex-1 gap-2" onClick={() => window.open(project.githubUrl, "_blank")}>
-                    <Github size={18} />
+                  <Button variant="outline" className="flex-1 gap-1.5 text-xs h-8" onClick={() => window.open(project.githubUrl, "_blank")}>
+                    <Github size={13} />
                     GitHub
                   </Button>
                 </div>
