@@ -18,7 +18,7 @@ const CERTS = [
     icon: Award,
     color: "text-blue-500",
     bg: "bg-blue-500/10",
-    url: "https://infyspringboard.onwingspan.com/web/user/app/certificate"
+    url: "https://drive.google.com/file/d/1lcjSj4vZS6VPPKBT4Eh6gcg29x_GNvDR/view?usp=sharing"
   },
   {
     title: "Introduction to Hardware and Operating Systems",
