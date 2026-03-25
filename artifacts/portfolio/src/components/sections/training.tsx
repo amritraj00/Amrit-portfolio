@@ -10,7 +10,7 @@ const EXPERIENCES = [
     type: "Social Work & Teaching",
     desc: "Contributed to community education by teaching underprivileged children and participating in social welfare activities.",
     icon: HeartHandshake,
-    certUrl: null
+    certUrl: "#"
   },
   {
     title: "Skill Development Program",
