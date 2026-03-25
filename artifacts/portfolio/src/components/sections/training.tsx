@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { HeartHandshake, Zap } from "lucide-react";
+import { HeartHandshake, Zap, ExternalLink } from "lucide-react";
 import { SectionHeading, GlassCard, Badge } from "../ui-elements";
 
 const EXPERIENCES = [
@@ -9,7 +9,8 @@ const EXPERIENCES = [
     duration: "15 Days",
     type: "Social Work & Teaching",
     desc: "Contributed to community education by teaching underprivileged children and participating in social welfare activities.",
-    icon: HeartHandshake
+    icon: HeartHandshake,
+    certUrl: null
   },
   {
     title: "Skill Development Program",
@@ -17,7 +18,8 @@ const EXPERIENCES = [
     duration: "2025",
     type: "Professional Development",
     desc: "Participated in university-organized skill development workshops covering industry tools, soft skills, and emerging technologies.",
-    icon: Zap
+    icon: Zap,
+    certUrl: "https://drive.google.com/file/d/1rPLipANpyn7UvpuKGf7MNos6SUBjc6b4/view?usp=sharing"
   }
 ];
 
@@ -45,16 +47,30 @@ export function Training() {
                   </div>
                   <Badge>{exp.type}</Badge>
                 </div>
-                
+
                 <h3 className="text-xl font-bold mb-2">{exp.title}</h3>
                 <div className="text-primary font-medium mb-4 flex justify-between items-center">
                   <span>{exp.org}</span>
                   <span className="text-sm text-muted-foreground bg-background px-2 py-1 rounded-md">{exp.duration}</span>
                 </div>
-                
+
                 <p className="text-muted-foreground leading-relaxed">
                   {exp.desc}
                 </p>
+
+                {exp.certUrl && (
+                  <div className="mt-5">
+                    <a
+                      href={exp.certUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-primary/30 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all duration-200"
+                    >
+                      <ExternalLink size={16} />
+                      View Certificate
+                    </a>
+                  </div>
+                )}
               </GlassCard>
             );
           })}
