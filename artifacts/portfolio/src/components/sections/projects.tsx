@@ -4,8 +4,8 @@ import { SectionHeading, GlassCard, Button, Badge } from "../ui-elements";
 
 const PROJECTS = [
   {
-    title: "Movie Booking System",
-    description: "A full-featured movie ticket booking platform with seat selection, payment integration, and admin panel for managing shows and theaters.",
+    title: "Movie Booking System (Frontend)",
+    description: "A responsive frontend web application for movie ticket booking featuring interactive seat selection, dynamic pricing UI, and a smooth booking flow.",
     image: "project-movie.png",
     tech: ["React", "Node.js", "MongoDB", "Express"],
     liveUrl: "#",
