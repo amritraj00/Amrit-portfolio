@@ -27,14 +27,6 @@ const PROJECTS = [
     liveUrl: "#",
     githubUrl: "#"
   },
-  {
-    title: "Cloud Architecture Project",
-    description: "Designed and deployed a highly available, scalable cloud architecture on AWS using EC2, S3, RDS, and CloudFront for a web application.",
-    image: "project-cloud.png",
-    tech: ["AWS", "EC2", "S3", "RDS", "CloudFront"],
-    liveUrl: "#",
-    githubUrl: "#"
-  }
 ];
 
 export function Projects() {

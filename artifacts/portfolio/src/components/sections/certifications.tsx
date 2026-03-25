@@ -1,5 +1,4 @@
-import { motion } from "framer-motion";
-import { ShieldCheck, Award, Monitor, Wifi } from "lucide-react";
+import { ShieldCheck, Award, Monitor, Wifi, ExternalLink } from "lucide-react";
 import { SectionHeading, GlassCard } from "../ui-elements";
 
 const CERTS = [
@@ -9,7 +8,8 @@ const CERTS = [
     year: "Dec 2025",
     icon: ShieldCheck,
     color: "text-orange-500",
-    bg: "bg-orange-500/10"
+    bg: "bg-orange-500/10",
+    url: "https://www.credly.com/badges"
   },
   {
     title: "Master Generative AI & Generative AI Tools",
@@ -17,7 +17,8 @@ const CERTS = [
     year: "Aug 2025",
     icon: Award,
     color: "text-blue-500",
-    bg: "bg-blue-500/10"
+    bg: "bg-blue-500/10",
+    url: "https://infyspringboard.onwingspan.com/web/user/app/certificate"
   },
   {
     title: "Introduction to Hardware and Operating Systems",
@@ -25,7 +26,8 @@ const CERTS = [
     year: "Sep 2024",
     icon: Monitor,
     color: "text-primary",
-    bg: "bg-primary/10"
+    bg: "bg-primary/10",
+    url: "https://www.coursera.org/account/accomplishments"
   },
   {
     title: "Fundamental of Network Communication",
@@ -33,7 +35,8 @@ const CERTS = [
     year: "Sep 2024",
     icon: Wifi,
     color: "text-green-500",
-    bg: "bg-green-500/10"
+    bg: "bg-green-500/10",
+    url: "https://www.coursera.org/account/accomplishments"
   }
 ];
 
@@ -47,27 +50,34 @@ export function Certifications() {
           {CERTS.map((cert, index) => {
             const Icon = cert.icon;
             return (
-              <GlassCard
+              <div
                 key={cert.title}
-                initial={{ opacity: 0, x: -30 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="flex items-center gap-6 p-6 hover:-translate-y-2 transition-all duration-300"
+                className="glass-card flex flex-col sm:flex-row sm:items-center gap-6 p-6"
+                style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <div className={`w-16 h-16 rounded-2xl flex items-center justify-center shrink-0 ${cert.bg} ${cert.color}`}>
                   <Icon size={32} />
                 </div>
-                
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold text-foreground mb-1">{cert.title}</h3>
-                  <div className="flex items-center gap-2 text-muted-foreground">
+
+                <div className="flex-1 min-w-0">
+                  <h3 className="text-lg font-bold text-foreground mb-1 leading-snug">{cert.title}</h3>
+                  <div className="flex items-center gap-2 text-muted-foreground text-sm">
                     <span className="font-medium">{cert.issuer}</span>
-                    <span className="w-1.5 h-1.5 rounded-full bg-border" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-border inline-block" />
                     <span>{cert.year}</span>
                   </div>
                 </div>
-              </GlassCard>
+
+                <a
+                  href={cert.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-primary/30 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all duration-200 shrink-0"
+                >
+                  <ExternalLink size={16} />
+                  View Certificate
+                </a>
+              </div>
             );
           })}
         </div>
