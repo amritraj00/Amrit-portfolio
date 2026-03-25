@@ -24,16 +24,13 @@ export function About() {
           {/* Left: Bio Text */}
           <div className="space-y-5 text-muted-foreground text-base leading-relaxed">
             <p>
-              I'm a B.Tech Computer Science student at Lovely Professional University, passionate about building scalable systems and solving real-world problems through technology.
+              I am a B.Tech Computer Science student at Lovely Professional University. My area of interest is Cloud Engineering, and I have a solid background in MERN stack development. I have hands-on experience in developing and deploying scalable applications and developing user-friendly and responsive web interfaces using modern technologies.
             </p>
             <p>
-              My approach is hands-on — I build projects to understand how real-world systems work, from frontend interfaces to cloud infrastructure and backend services.
+              I have a keen interest in utilizing the power of cloud platforms to build efficient, secure, and high-performance systems. In addition, I have the ability to build complete and impactful solutions by utilizing my skills in full-stack development. I work on various projects to improve my skills in cloud and application development.
             </p>
             <p>
-              Currently focused on full-stack web development and cloud engineering, while actively working on projects that demonstrate clean architecture and scalable design.
-            </p>
-            <p>
-              I believe in continuous learning and building incrementally — starting with solid fundamentals before moving to advanced implementations using AWS, Docker, and modern DevOps practices.
+              My interest is to become a cloud-oriented software developer and make a contribution to the development of innovative and scalable technologies.
             </p>
           </div>
 
