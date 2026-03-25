@@ -27,7 +27,7 @@ const CERTS = [
     icon: Monitor,
     color: "text-primary",
     bg: "bg-primary/10",
-    url: "https://www.coursera.org/account/accomplishments"
+    url: "https://drive.google.com/file/d/1JSM9ElTSdrx-VknOko4MrpUn2vEYlw4e/view?usp=sharing"
   },
   {
     title: "Fundamental of Network Communication",
