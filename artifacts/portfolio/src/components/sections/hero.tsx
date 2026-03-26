@@ -106,32 +106,6 @@ export function Hero() {
 
         </div>
 
-        {/* Stats Bar */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.6, ease: "easeOut" }}
-          className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4"
-        >
-          {[
-            { value: "2+", label: "Years Coding" },
-            { value: "5+", label: "Projects Built" },
-            { value: "6+", label: "CGPA" },
-            { value: "10+", label: "Certifications" },
-          ].map((stat, i) => (
-            <motion.div
-              key={stat.label}
-              initial={{ opacity: 0, scale: 0.85 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.5, delay: 0.7 + i * 0.1 }}
-              className="glass rounded-2xl px-6 py-5 text-center hover:-translate-y-1 transition-transform duration-300"
-            >
-              <div className="text-3xl font-bold text-gradient">{stat.value}</div>
-              <div className="text-sm text-muted-foreground mt-1 font-medium">{stat.label}</div>
-            </motion.div>
-          ))}
-        </motion.div>
-
       </div>
     </section>
   );
