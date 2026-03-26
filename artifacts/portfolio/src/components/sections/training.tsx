@@ -10,7 +10,7 @@ const EXPERIENCES = [
     type: "Social Work & Teaching",
     desc: "Contributed to community education by teaching underprivileged children and participating in social welfare activities.",
     icon: HeartHandshake,
-    certUrl: "#"
+    certUrl: "https://drive.google.com/file/d/163p1qGoiZp_lzdgMKRPr5KrOgMJZp3W4/view?usp=sharing"
   },
   {
     title: "Skill Development Program",
